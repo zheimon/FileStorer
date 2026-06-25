@@ -10,7 +10,7 @@ Built using **Node.js, Express, and MongoDB**, with support for file uploads, fo
 - 📤 **File Uploads** – Store files in **Cloudinary** (supports multiple file types).
 - 📁 **Folder Management** – Create, delete, and manage folders.
 - 📂 **File Management** – Search, download, delete, and preview files.
-- 🎬 **Media Streaming** – Stream videos efficiently using **data chunking**.
+- 🎬 **Media Streaming** – Stream videos efficiently using **data chunking****.
 
 ---
 
