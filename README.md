@@ -19,7 +19,7 @@ Built using **Node.js, Express, and MongoDB**, with support for file uploads, fo
 - **Database**: MongoDB, Mongoose  
 - **Authentication**: JWT, bcrypt  
 - **File Handling**: Multer, Cloudinary  
-- **Middleware**: cookie-parser  
+- **Middleware**: cookie-parser.. 
 
 ---
 
